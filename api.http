@@ -1,0 +1,45 @@
+POST http://localhost:5000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Complete Web Development Assignment",
+  "description": "Build and test the collaborative To-Do List API using Mongoose",
+  "dueDate": "2026-08-30T12:00:00.000Z"
+}
+
+###
+
+GET http://localhost:5000/api/tasks
+
+###
+
+GET http://localhost:5000/api/tasks?completed=false
+
+###
+
+GET http://localhost:5000/api/tasks/64e2978a1f2b2e5a4c9e782b
+
+###
+
+PATCH http://localhost:5000/api/tasks/64e2978a1f2b2e5a4c9e782b
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+###
+
+PUT http://localhost:5000/api/tasks/64e2978a1f2b2e5a4c9e782b
+Content-Type: application/json
+
+{
+  "title": "Complete Web Development Assignment - Updated",
+  "description": "Full update of the task",
+  "isCompleted": true,
+  "dueDate": "2026-08-31T12:00:00.000Z"
+}
+
+###
+
+DELETE http://localhost:5000/api/tasks/64e2978a1f2b2e5a4c9e782b
